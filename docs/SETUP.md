@@ -34,3 +34,15 @@ Jalankan **Play** di Roblox Studio. Tombol MEMANCING akan muncul di layar. Tekan
 Setelah prototipe berjalan, bangun pulau tropis, area spawn, dermaga, pantai, toko ikan, dan zona laut. Lalu tambahkan sistem inventaris, jual ikan, upgrade pancing, perahu, dan DataStore.
 
 Jangan pernah menaruh password atau token akun Roblox/GitHub di file repository.
+
+
+## 5. Membuat pulau otomatis
+
+Ada script pembuat map awal di `src/Server/WorldBuilder.server.lua`.
+
+1. Di Roblox Studio, buat Script bernama `WorldBuilder` di `ServerScriptService`.
+2. Salin seluruh isi file tersebut ke Script itu.
+3. Tekan **Play**. Pulau tropis, laut, area spawn, dua toko, dermaga, pohon, batu, dan papan sambutan akan dibuat otomatis.
+4. Untuk mengubah map, hentikan Play lalu ubah ukuran/posisi di script. Script membuat ulang folder `FishingWorldMap` setiap kali game dimulai.
+
+Script ini membuat map prototipe dari Part Roblox, bukan map final dengan terrain detail atau model 3D khusus.
