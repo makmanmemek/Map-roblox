@@ -49,7 +49,7 @@ local function makeTree(x, z, scale)
         local leaf = part("Palm Leaf", Vector3.new(2, 1, 13) * scale,
             Vector3.new(x + math.cos(angle) * 4 * scale, crownY,
                 z + math.sin(angle) * 4 * scale),
-            Color3.fromRGB( forty or 55, 145, 65), Enum.Material.Grass)
+            Color3.fromRGB(55, 145, 65), Enum.Material.Grass)
         leaf.Shape = Enum.PartType.Block
         leaf.Orientation = Vector3.new(0, -math.deg(angle), -22)
     end
